@@ -17,7 +17,7 @@ Adaptive and accelerated first-order methods, non-Euclidean optimization, and co
 
 **Scientific Computing and Optimization**
 
-Optimization methods for scientific computing, with particular interests in quantum computing, computational materials science, and structure-exploiting algorithm design.
+Optimization methods for scientific computing, with particular interests in quantum computing and structure-exploiting algorithm design.
 
 **Neural Networks and Optimization**
 
