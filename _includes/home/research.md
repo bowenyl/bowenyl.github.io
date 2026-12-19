@@ -4,7 +4,7 @@ My research focuses on mathematical optimization and its applications to statist
 
 My research interests center on the following interconnected directions:
 
-**Optimization Algorithms and Landscape Geometry:** Adaptive and accelerated methods, stochastic optimization, non-Euclidean geometry, and the interplay between nonconvex landscape geometry and algorithmic behavior.
+**Optimization Algorithms and Landscape Geometry:** Adaptive and accelerated methods, stochastic optimization, non-Euclidean geometry, and the interplay between nonconvex landscapes and algorithmic behavior.
 
 **Optimization for Statistical Inference and Learning:** Parameter estimation, likelihood-based learning, statistical efficiency, and generalization.
 
