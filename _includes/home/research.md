@@ -2,7 +2,7 @@
 
 My research focuses on mathematical optimization and its applications to statistical inference and optimal control, with an emphasis on algorithm design, mathematical foundations, and computational efficiency.
 
-My research interests center on three interconnected directions:
+My research interests center on the following interconnected directions:
 
 **Optimization Algorithms and Landscape Geometry:** Adaptive and accelerated methods, stochastic optimization, non-Euclidean geometry, and the interplay between nonconvex landscape geometry and algorithmic behavior.
 
