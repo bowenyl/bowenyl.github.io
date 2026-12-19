@@ -1,6 +1,6 @@
 ## Research
 
-My research lies at the intersection of mathematical optimization, statistics, and control, with an emphasis on algorithm design, mathematical foundations, and computational efficiency.
+My research focuses on mathematical optimization and its applications to statistical inference and optimal control, with an emphasis on algorithm design, mathematical foundations, and computational efficiency.
 
 My research interests center on three interconnected directions:
 
