@@ -1,14 +1,13 @@
-
 ## Research
 
-My research focuses on optimization theory and algorithms, with particular interests in stochastic optimization, adaptive and accelerated methods, and the interplay between problem structure and algorithmic complexity.
+My research lies at the intersection of mathematical optimization, statistics, and control, with an emphasis on algorithm design, mathematical foundations, and computational efficiency.
 
-### Current Research
+My research interests center on three interconnected directions:
 
-**Stochastic Optimization and Preconditioning**
+- **Optimization Algorithms and Landscape Geometry:** Adaptive and accelerated methods, stochastic optimization, non-Euclidean geometry, and the interplay between nonconvex landscape geometry and algorithmic behavior.
 
-Stochastic first-order methods, heavy-tailed noise, nonlinear gradient transformations, and preconditioning.
+- **Optimization for Statistical Inference and Learning:** Parameter estimation, likelihood-based learning, statistical efficiency, and generalization.
 
-**Adaptive Optimization and Function Classes**
+- **Optimization for Control and Dynamical Systems:** Optimal control, inverse problems, data assimilation, and structure-exploiting numerical algorithms.
 
-Adaptive and accelerated first-order methods, non-Euclidean optimization, and convergence theory under various smoothness, growth, and error-bound conditions.
+Through these directions, I aim to develop efficient and theoretically grounded computational methods for learning from data and for understanding and controlling dynamical systems.
