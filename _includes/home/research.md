@@ -12,13 +12,3 @@ Stochastic first-order methods, heavy-tailed noise, nonlinear gradient transform
 **Adaptive Optimization and Function Classes**
 
 Adaptive and accelerated first-order methods, non-Euclidean optimization, and convergence theory under various smoothness, growth, and error-bound conditions.
-
-### Emerging Research Interests
-
-**Scientific Computing and Optimization**
-
-Optimization methods for scientific computing, with particular interests in quantum computing and structure-exploiting algorithm design.
-
-**Neural Networks and Optimization**
-
-Mathematical foundations of neural-network architectures, graph-based computational models, expressivity, and computational complexity.
